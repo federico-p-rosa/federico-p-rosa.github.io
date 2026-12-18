@@ -1,0 +1,13 @@
+# Changelog
+
+## 2026-12-18 — v0.1 (first version)
+
+- One-page site with Hero, Experience, Projects, Education and Contact, built from the December 2026 CV.
+- Nova SBE grades: full course list with ECTS, ECTS-weighted average (17.17/20) recalculated from the grade data, credits completed.
+- Lufthansa equity research listed as in progress.
+- CV available as a PDF download.
+- FR logo (double rule) in the header; square version as favicon. Navy accent colour.
+- SEO and Open Graph tags, link-preview image.
+- Self-hosted Source Serif 4; system sans-serif for body text.
+- Mobile layout and print stylesheet.
+- Custom domain `federicorosa.eu` via `CNAME`.
