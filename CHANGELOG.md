@@ -6,6 +6,7 @@
 - Master's wording aligned with Nova SBE: Area of Expertise in Financial Management (page and link-preview image).
 - CV PDF updated: name, website link, master's area of expertise, ECTS-weighted average 17.2/20.
 - PwC Case Challenge entry expanded: scope of the model, case-by-case work on defaulted loans, sensitivities; bank described as fictional.
+- Sport entry corrected: water polo is now shown as a past activity (2011–2026).
 
 ## 2026-12-18 — v0.1 (first version)
 
