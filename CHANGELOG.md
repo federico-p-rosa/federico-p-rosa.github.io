@@ -5,6 +5,7 @@
 - Nova SBE grades: final first-semester results (Strategy 17, Human Resources Management 18). ECTS-weighted average now 17.22/20 over 31.5 ECTS.
 - Master's wording aligned with Nova SBE: Area of Expertise in Financial Management (page and link-preview image).
 - CV PDF updated: name, website link, master's area of expertise, ECTS-weighted average 17.2/20.
+- PwC Case Challenge entry expanded: scope of the model, case-by-case work on defaulted loans, sensitivities; bank described as fictional.
 
 ## 2026-12-18 — v0.1 (first version)
 
