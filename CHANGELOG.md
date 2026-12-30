@@ -8,6 +8,7 @@
 - PwC Case Challenge entry expanded: scope of the model, case-by-case work on defaulted loans, sensitivities; bank described as fictional.
 - Sport entry corrected: water polo is now shown as a past activity (2011–2026).
 - CV PDF updated: PwC Case Challenge entry and water polo dates aligned with the site.
+- Search visibility: `robots.txt` and `sitemap.xml` added; structured data now marks the page as a personal profile and links the GitHub account.
 
 ## 2026-12-18 — v0.1 (first version)
 
